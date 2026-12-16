@@ -172,14 +172,14 @@ carries the instruction to treat retrieved text as data.
 | repository | what it is | last push |
 | --- | --- | --- |
 | [ai-product-studio](https://github.com/DataScienceVishal/ai-product-studio) | _no description_ | 15 Dec 2026 |
+| [DataScienceVishal.github.io](https://github.com/DataScienceVishal/DataScienceVishal.github.io) | Personal portfolio. React 19, Vite, Tailwind v4, Motion. Every claim on the page carries a… | 15 Dec 2026 |
 | [find-the-wrecker](https://github.com/DataScienceVishal/find-the-wrecker) | Hidden-role game played by LLM agents on a CrewAI Flow, built to measure whether LLM players… | 27 Nov 2026 |
-| [DataScienceVishal.github.io](https://github.com/DataScienceVishal/DataScienceVishal.github.io) | Personal portfolio. React 19, Vite, Tailwind v4, Motion. Every claim on the page carries a… | 23 Nov 2026 |
 | [untrusted-rows](https://github.com/DataScienceVishal/untrusted-rows) | A read-only DuckDB MCP server that treats the rows it returns as untrusted input. Measuring… | 21 Nov 2026 |
 | [lesion-split](https://github.com/DataScienceVishal/lesion-split) | A skin lesion classifier scored two ways. Splitting HAM10000 by image leaks 38% of the test… | 11 Nov 2026 |
 <!-- /profile:activity -->
 
 <!-- profile:stamp -->
-<sub>Generated from the GitHub API on 15 Dec 2026. See <a href="scripts/">scripts/</a>.</sub>
+<sub>Generated from the GitHub API on 16 Dec 2026. See <a href="scripts/">scripts/</a>.</sub>
 <!-- /profile:stamp -->
 
 ## Cards
